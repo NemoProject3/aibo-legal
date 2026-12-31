@@ -1,2 +1,3 @@
-# aibo-legal
-Support, privacy policy, and terms for AIBO by NemoProject
+# AIBO legal pages
+
+Support, privacy policy, and terms for AIBO by NemoProject.
